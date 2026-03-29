@@ -1,0 +1,34 @@
+{
+  "best_model": "gradient_boosting",
+  "validation_accuracy": 0.7932960893854749,
+  "validation_precision": 0.75,
+  "validation_recall": 0.6956521739130435,
+  "validation_f1": 0.7218045112781954,
+  "classification_report": {
+    "0": {
+      "precision": 0.8173913043478261,
+      "recall": 0.8545454545454545,
+      "f1-score": 0.8355555555555556,
+      "support": 110.0
+    },
+    "1": {
+      "precision": 0.75,
+      "recall": 0.6956521739130435,
+      "f1-score": 0.7218045112781954,
+      "support": 69.0
+    },
+    "accuracy": 0.7932960893854749,
+    "macro avg": {
+      "precision": 0.7836956521739131,
+      "recall": 0.775098814229249,
+      "f1-score": 0.7786800334168755,
+      "support": 179.0
+    },
+    "weighted avg": {
+      "precision": 0.7914136507165412,
+      "recall": 0.7932960893854749,
+      "f1-score": 0.7917073876497575,
+      "support": 179.0
+    }
+  }
+}
